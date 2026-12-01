@@ -6,7 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <title>Chapter 2 Experimental Design (DoE) | Meta-Workflow</title>
   <meta name="description" content="This is a workflow for metabolomics studies." />
-  <meta name="generator" content="bookdown 0.46 and GitBook 2.6.7" />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
 
   <meta property="og:title" content="Chapter 2 Experimental Design (DoE) | Meta-Workflow" />
   <meta property="og:type" content="book" />
@@ -23,7 +23,7 @@
 <meta name="author" content="Miao YU" />
 
 
-<meta name="date" content="2026-04-02" />
+<meta name="date" content="2026-12-01" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -55,14 +55,14 @@
 <script src="libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
 <script src="libs/viz-1.8.2/viz.js"></script>
 <link href="libs/DiagrammeR-styles-0.2/styles.css" rel="stylesheet" />
-<script src="libs/grViz-binding-1.0.11/grViz.js"></script>
+<script src="libs/grViz-binding-1.0.12/grViz.js"></script>
 <link href="libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet" />
 <script src="libs/d3-3.3.8/d3.min.js"></script>
 <script src="libs/dagre-0.4.0/dagre-d3.min.js"></script>
 <link href="libs/mermaid-0.3.0/dist/mermaid.css" rel="stylesheet" />
 <script src="libs/mermaid-0.3.0/dist/mermaid.slim.min.js"></script>
 <script src="libs/chromatography-0.1/chromatography.js"></script>
-<script src="libs/DiagrammeR-binding-1.0.11/DiagrammeR.js"></script>
+<script src="libs/DiagrammeR-binding-1.0.12/DiagrammeR.js"></script>
 
 
 <style type="text/css">
@@ -567,9 +567,7 @@ div.csl-indent {
 ## NOTE: n is number of *pairs*, sd is std.dev. of *differences* within pairs</code></pre>
 <p>However, since sometimes we cannot perform a preliminary experiment, we may directly compute the power based on false discovery rate control. If the power is lower than a certain value, say 0.8, we may exclude that peak from significant features or interpret it as exploratory evidence only.</p>
 <p>In this review <span class="citation">(<a href="#ref-oberg2009">Oberg and Vitek 2009</a>)</span>, author suggest to estimate an average <span class="math inline">\(\alpha\)</span> according to this equation <span class="citation">(<a href="#ref-benjamini1995">Benjamini and Hochberg 1995</a>)</span> and then use normal way to calculate the sample numbers:</p>
-<p><span class="math display">\[
-\alpha_{ave} \leq (1-\beta_{ave})\cdot q\frac{1}{1+(1-q)\cdot m_0/m_1}
-\]</span></p>
+<p><span class="math display">\[\alpha_{ave} \leq (1-\beta_{ave})\cdot q\frac{1}{1+(1-q)\cdot m_0/m_1}\]</span></p>
 <p>Other study <span class="citation">(<a href="#ref-blaise2016a">Blaise et al. 2016</a>)</span> show a method based on simulation to estimate the sample size. They used BY correction to limit the influences from correlations. Other investigation could be found here<span class="citation">(<a href="#ref-saccenti2016">Saccenti and Timmerman 2016</a>; <a href="#ref-blaise2013">Blaise 2013</a>)</span>. However, the nature of omics study make the power analysis hard to use one number for all metabolites and all the methods are trying to find a balance to represent more peaks with least samples.</p>
 <p>For study planning, it is also useful to distinguish <strong>discovery</strong> and <strong>validation</strong>:</p>
 <ul>

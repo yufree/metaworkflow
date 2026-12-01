@@ -6,7 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <title>Chapter 5 Workflow | Meta-Workflow</title>
   <meta name="description" content="This is a workflow for metabolomics studies." />
-  <meta name="generator" content="bookdown 0.46 and GitBook 2.6.7" />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
 
   <meta property="og:title" content="Chapter 5 Workflow | Meta-Workflow" />
   <meta property="og:type" content="book" />
@@ -23,7 +23,7 @@
 <meta name="author" content="Miao YU" />
 
 
-<meta name="date" content="2026-04-02" />
+<meta name="date" content="2026-12-01" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -55,14 +55,14 @@
 <script src="libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
 <script src="libs/viz-1.8.2/viz.js"></script>
 <link href="libs/DiagrammeR-styles-0.2/styles.css" rel="stylesheet" />
-<script src="libs/grViz-binding-1.0.11/grViz.js"></script>
+<script src="libs/grViz-binding-1.0.12/grViz.js"></script>
 <link href="libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet" />
 <script src="libs/d3-3.3.8/d3.min.js"></script>
 <script src="libs/dagre-0.4.0/dagre-d3.min.js"></script>
 <link href="libs/mermaid-0.3.0/dist/mermaid.css" rel="stylesheet" />
 <script src="libs/mermaid-0.3.0/dist/mermaid.slim.min.js"></script>
 <script src="libs/chromatography-0.1/chromatography.js"></script>
-<script src="libs/DiagrammeR-binding-1.0.11/DiagrammeR.js"></script>
+<script src="libs/DiagrammeR-binding-1.0.12/DiagrammeR.js"></script>
 
 
 <style type="text/css">
@@ -487,8 +487,8 @@ div.csl-indent {
 <span id="cb11-13"><a href="workflow-2.html#cb11-13" tabindex="-1"></a><span class="st">B --&gt; E</span></span>
 <span id="cb11-14"><a href="workflow-2.html#cb11-14" tabindex="-1"></a><span class="st">C --&gt; H</span></span>
 <span id="cb11-15"><a href="workflow-2.html#cb11-15" tabindex="-1"></a><span class="st">&quot;</span>)</span></code></pre></div>
-<div class="DiagrammeR html-widget html-fill-item" id="htmlwidget-81262e6bed6ed4129892" style="width:672px;height:480px;"></div>
-<script type="application/json" data-for="htmlwidget-81262e6bed6ed4129892">{"x":{"diagram":"\nflowchart TB\nI(peak-picking) --> C\nC(visualization) --> D(normalization/batch correction)\nD --> A(annotation/identification)\nA --> H(statistical analysis)\nC --> A --> B(omics analysis)\nD --> H\nB --> H\nH --> E(experimental validation)\nA --> E\nH --> A\nB --> E\nC --> H\n"},"evals":[],"jsHooks":[]}</script>
+<div class="DiagrammeR html-widget html-fill-item" id="htmlwidget-0b912f499ee4575db97b" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-0b912f499ee4575db97b">{"x":{"diagram":"\nflowchart TB\nI(peak-picking) --> C\nC(visualization) --> D(normalization/batch correction)\nD --> A(annotation/identification)\nA --> H(statistical analysis)\nC --> A --> B(omics analysis)\nD --> H\nB --> H\nH --> E(experimental validation)\nA --> E\nH --> A\nB --> E\nC --> H\n"},"evals":[],"jsHooks":[]}</script>
 <div id="platform-for-metabolomics-data-analysis" class="section level2 hasAnchor" number="5.1">
 <h2><span class="header-section-number">5.1</span> Platform for metabolomics data analysis<a href="workflow-2.html#platform-for-metabolomics-data-analysis" class="anchor-section" aria-label="Anchor link to header"></a></h2>
 <p>Many open-source metabolomics projects are available, and a useful overview can be found <a href="http://strimmerlab.org/notes/mass-spectrometry.html">here</a>.</p>
@@ -917,7 +917,7 @@ Volikov, Alexander, Gleb Rukhovich, and Irina V. Perminova. 2023. <span>“<span
 Wang, Mingxun, Jeremy J. Carver, Vanessa V. Phelan, et al. 2016. <span>“Sharing and Community Curation of Mass Spectrometry Data with <span>Global Natural Products Social Molecular Networking</span>.”</span> <em>Nature Biotechnology</em> 34 (8): 828–37. <a href="https://doi.org/10.1038/nbt.3597">https://doi.org/10.1038/nbt.3597</a>.
 </div>
 <div id="ref-weber2017" class="csl-entry">
-Weber, Ralf J. M., Thomas N. Lawson, Reza M. Salek, et al. 2017. <span>“Computational Tools and Workflows in Metabolomics: <span>An</span> International Survey Highlights the Opportunity for Harmonisation Through <span>Galaxy</span>.”</span> <em>Metabolomics</em> 13 (2). <a href="https://doi.org/10.1007/s11306-016-1147-x">https://doi.org/10.1007/s11306-016-1147-x</a>.
+Weber, Ralf J. M., Thomas N. Lawson, Reza M. Salek, et al. 2017. <span>“Computational Tools and Workflows in Metabolomics: <span>An</span> International Survey Highlights the Opportunity for Harmonisation through <span>Galaxy</span>.”</span> <em>Metabolomics</em> 13 (2). <a href="https://doi.org/10.1007/s11306-016-1147-x">https://doi.org/10.1007/s11306-016-1147-x</a>.
 </div>
 <div id="ref-wen2017" class="csl-entry">
 Wen, Bo, Zhanlong Mei, Chunwei Zeng, and Siqi Liu. 2017. <span>“<span class="nocase">metaX</span>: A Flexible and Comprehensive Software for Processing Metabolomics Data.”</span> <em>BMC Bioinformatics</em> 18 (March): 183. <a href="https://doi.org/10.1186/s12859-017-1579-y">https://doi.org/10.1186/s12859-017-1579-y</a>.

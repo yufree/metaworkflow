@@ -6,7 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <title>Chapter 10 Statistical Analysis | Meta-Workflow</title>
   <meta name="description" content="This is a workflow for metabolomics studies." />
-  <meta name="generator" content="bookdown 0.46 and GitBook 2.6.7" />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
 
   <meta property="og:title" content="Chapter 10 Statistical Analysis | Meta-Workflow" />
   <meta property="og:type" content="book" />
@@ -23,7 +23,7 @@
 <meta name="author" content="Miao YU" />
 
 
-<meta name="date" content="2026-04-02" />
+<meta name="date" content="2026-12-01" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -55,14 +55,14 @@
 <script src="libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
 <script src="libs/viz-1.8.2/viz.js"></script>
 <link href="libs/DiagrammeR-styles-0.2/styles.css" rel="stylesheet" />
-<script src="libs/grViz-binding-1.0.11/grViz.js"></script>
+<script src="libs/grViz-binding-1.0.12/grViz.js"></script>
 <link href="libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet" />
 <script src="libs/d3-3.3.8/d3.min.js"></script>
 <script src="libs/dagre-0.4.0/dagre-d3.min.js"></script>
 <link href="libs/mermaid-0.3.0/dist/mermaid.css" rel="stylesheet" />
 <script src="libs/mermaid-0.3.0/dist/mermaid.slim.min.js"></script>
 <script src="libs/chromatography-0.1/chromatography.js"></script>
-<script src="libs/DiagrammeR-binding-1.0.11/DiagrammeR.js"></script>
+<script src="libs/DiagrammeR-binding-1.0.12/DiagrammeR.js"></script>
 
 
 <style type="text/css">
@@ -577,9 +577,7 @@ Use pathway analysis and network analysis after normalization, annotation, and d
 </tbody>
 </table>
 <p>The distance could be:</p>
-<p><span class="math display">\[
-distance = |10-54|+|13-23|+|21-16| = 59
-\]</span></p>
+<p><span class="math display">\[distance = |10-54|+|13-23|+|21-16| = 59\]</span></p>
 <p>Also you could use the sum of squares or other way to stand for the similarity. After you defined a “distance”, you could get the distances between all of pairs for your samples. If two samples’ distance was the smallest, put them together as one group. Then calculate the distances again to combine the small group into big group until all of the samples were include in one group. Then draw a dendrogram for those process.</p>
 <p>The following issue is that how to cluster samples? You might set a cut-off and directly get the group from the dendrogram. However, sometimes you were ordered to cluster the samples into certain numbers of groups such as three. In such situation, you need K means cluster analysis.</p>
 <p>The basic idea behind the K means is that generate three virtual samples and calculate the distances between those three virtual samples and all of the other samples. There would be three values for each samples. Choose the smallest values and class that sample into this group. Then your samples were classified into three groups. You need to calculate the center of those three groups and get three new virtual samples. Repeat such process until the group members unchanged and you get your samples classified.</p>
@@ -796,7 +794,7 @@ Galal, Aya, Marwa Talal, and Ahmed Moustafa. 2022. <span>“Applications of Mach
 Gloaguen, Yoann, Jennifer A. Kirwan, and Dieter Beule. 2022. <span>“Deep <span>Learning-Assisted Peak Curation</span> for <span>Large-Scale LC-MS Metabolomics</span>.”</span> <em>Analytical Chemistry</em> 94 (12): 4930–37. <a href="https://doi.org/10.1021/acs.analchem.1c02220">https://doi.org/10.1021/acs.analchem.1c02220</a>.
 </div>
 <div id="ref-hemani2018" class="csl-entry">
-<span class="nocase">Hemani, Gibran, Jie Zheng, Benjamin Elsworth, et al.</span> 2018. <span>“The <span>MR-Base</span> Platform Supports Systematic Causal Inference Across the Human Phenome.”</span> <em>eLife</em> 7: e34408. <a href="https://doi.org/10.7554/eLife.34408">https://doi.org/10.7554/eLife.34408</a>.
+<span class="nocase">Hemani, Gibran, Jie Zheng, Benjamin Elsworth, et al.</span> 2018. <span>“The <span>MR-Base</span> Platform Supports Systematic Causal Inference across the Human Phenome.”</span> <em>eLife</em> 7: e34408. <a href="https://doi.org/10.7554/eLife.34408">https://doi.org/10.7554/eLife.34408</a>.
 </div>
 <div id="ref-holmes2017" class="csl-entry">
 <span class="nocase">Holmes, Michael V, Iona Y Millwood, Christiana Kartsonaki, et al.</span> 2018. <span>“<span class="nocase">Lipids, lipoproteins, and metabolites and risk of myocardial infarction and stroke</span>.”</span> <em>Journal of the American College of Cardiology</em> 71 (6): 620–32. <a href="https://doi.org/10.1016/j.jacc.2017.12.006">https://doi.org/10.1016/j.jacc.2017.12.006</a>.

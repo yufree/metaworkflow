@@ -6,7 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <title>Chapter 7 Annotation | Meta-Workflow</title>
   <meta name="description" content="This is a workflow for metabolomics studies." />
-  <meta name="generator" content="bookdown 0.46 and GitBook 2.6.7" />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
 
   <meta property="og:title" content="Chapter 7 Annotation | Meta-Workflow" />
   <meta property="og:type" content="book" />
@@ -23,7 +23,7 @@
 <meta name="author" content="Miao YU" />
 
 
-<meta name="date" content="2026-04-02" />
+<meta name="date" content="2026-12-01" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -55,14 +55,14 @@
 <script src="libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
 <script src="libs/viz-1.8.2/viz.js"></script>
 <link href="libs/DiagrammeR-styles-0.2/styles.css" rel="stylesheet" />
-<script src="libs/grViz-binding-1.0.11/grViz.js"></script>
+<script src="libs/grViz-binding-1.0.12/grViz.js"></script>
 <link href="libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet" />
 <script src="libs/d3-3.3.8/d3.min.js"></script>
 <script src="libs/dagre-0.4.0/dagre-d3.min.js"></script>
 <link href="libs/mermaid-0.3.0/dist/mermaid.css" rel="stylesheet" />
 <script src="libs/mermaid-0.3.0/dist/mermaid.slim.min.js"></script>
 <script src="libs/chromatography-0.1/chromatography.js"></script>
-<script src="libs/DiagrammeR-binding-1.0.11/DiagrammeR.js"></script>
+<script src="libs/DiagrammeR-binding-1.0.12/DiagrammeR.js"></script>
 
 
 <style type="text/css">
@@ -569,7 +569,7 @@ div.csl-indent {
 <h2><span class="header-section-number">7.3</span> Step 1: constrain candidates by molecular formula<a href="annotation.html#step-1-constrain-candidates-by-molecular-formula" class="anchor-section" aria-label="Anchor link to header"></a></h2>
 <p>Once the annotation limits are clear, the next step is to reduce the candidate space using accurate mass, isotope patterns, and chemical plausibility rules before structural searching.</p>
 <p>Cheminformatics will help for MS annotation. The first task is molecular formula assignment. For a given accurate mass, the formula should be constrained by predefined element type and atom number, mass error window and rules of chemical bonding, such as double bond equivalent (DBE) and the nitrogen rule. The nitrogen rule is that an odd nominal molecular mass implies also an odd number of nitrogen. This rule should only be used with nominal (integer) masses. Degree of unsaturation or DBE use rings-plus-double-bonds equivalent (RDBE) values, which should be interger. The elements oxygen and sulphur were not taken into account. Otherwise the molecular formula will not be true.</p>
-<p><span class="math display">\[RDBE = C+Si - 1/2(H+F+Cl+Br+I) + 1/2(N+P)+1 \]</span></p>
+<p><span class="math display">\[RDBE = C+Si - 1/2(H+F+Cl+Br+I) + 1/2(N+P)+1\]</span></p>
 <p>To assign molecular formula to a mass to charge ratio, Seven Golden Rules <span class="citation">(<a href="#ref-kind2007">Kind and Fiehn 2007</a>)</span> for heuristic filtering of molecular formulas should be considered:</p>
 <ul>
 <li>Apply heuristic restrictions for number of elements during formula generation. This is the table for known compounds:</li>
@@ -957,7 +957,7 @@ Bach, Eric, Emma L. Schymanski, and Juho Rousu. 2022. <span>“Joint Structural 
 Baran, Richard, and Trent R. Northen. 2013. <span>“Robust <span>Automated Mass Spectra Interpretation</span> and <span>Chemical Formula Calculation Using Mixed Integer Linear Programming</span>.”</span> <em>Analytical Chemistry</em> 85 (20): 9777–84. <a href="https://doi.org/10.1021/ac402180c">https://doi.org/10.1021/ac402180c</a>.
 </div>
 <div id="ref-barranco-altirriba2021" class="csl-entry">
-Barranco-Altirriba, Maria, Pol Solà-Santos, Sergio Picart-Armada, Samir Kanaan-Izquierdo, Jordi Fonollosa, and Alexandre Perera-Lluna. 2021. <span>“<span class="nocase">mWISE</span>: <span>An Algorithm</span> for <span>Context-Based Annotation</span> of <span>Liquid Chromatography</span>–<span>Mass Spectrometry Features</span> Through <span>Diffusion</span> in <span>Graphs</span>.”</span> <em>Analytical Chemistry</em> 93 (31): 10772–78. <a href="https://doi.org/10.1021/acs.analchem.1c00238">https://doi.org/10.1021/acs.analchem.1c00238</a>.
+Barranco-Altirriba, Maria, Pol Solà-Santos, Sergio Picart-Armada, Samir Kanaan-Izquierdo, Jordi Fonollosa, and Alexandre Perera-Lluna. 2021. <span>“<span class="nocase">mWISE</span>: <span>An Algorithm</span> for <span>Context-Based Annotation</span> of <span>Liquid Chromatography</span>–<span>Mass Spectrometry Features</span> through <span>Diffusion</span> in <span>Graphs</span>.”</span> <em>Analytical Chemistry</em> 93 (31): 10772–78. <a href="https://doi.org/10.1021/acs.analchem.1c00238">https://doi.org/10.1021/acs.analchem.1c00238</a>.
 </div>
 <div id="ref-baygi2023" class="csl-entry">
 Baygi, Sadjad Fakouri, Yashwant Kumar, and Dinesh Kumar Barupal. 2023. <span>“<span>IDSL</span>.<span>CSA</span>: <span>Composite Spectra Analysis</span> for <span>Chemical Annotation</span> of <span>Untargeted Metabolomics Datasets</span>.”</span> <em>IDSL.CSA: Composite Spectra Analysis for Chemical Annotation of Untargeted Metabolomics Datasets</em>, ahead of print, June. <a href="https://doi.org/10.1021/acs.analchem.3c00376">https://doi.org/10.1021/acs.analchem.3c00376</a>.
@@ -981,7 +981,7 @@ Briere, Yaset Caicedo de la, Louis-Felix Nothias, and Pieter C Dorrestein. 2025.
 Broeckling, C. D., F. A. Afsar, S. Neumann, A. Ben-Hur, and J. E. Prenni. 2014. <span>“<span>RAMClust</span>: <span>A Novel Feature Clustering Method Enables Spectral-Matching-Based Annotation</span> for <span>Metabolomics Data</span>.”</span> <em>Analytical Chemistry</em> 86 (14): 6812–17. <a href="https://doi.org/10.1021/ac501530d">https://doi.org/10.1021/ac501530d</a>.
 </div>
 <div id="ref-broeckling2016" class="csl-entry">
-Broeckling, Corey D., Andrea Ganna, Mark Layer, et al. 2016. <span>“Enabling <span>Efficient</span> and <span>Confident Annotation</span> of <span>LC</span>-<span>MS Metabolomics Data</span> Through <span>MS1 Spectrum</span> and <span>Time Prediction</span>.”</span> <em>Analytical Chemistry</em> 88 (18): 9226–34. <a href="https://doi.org/10.1021/acs.analchem.6b02479">https://doi.org/10.1021/acs.analchem.6b02479</a>.
+Broeckling, Corey D., Andrea Ganna, Mark Layer, et al. 2016. <span>“Enabling <span>Efficient</span> and <span>Confident Annotation</span> of <span>LC</span>-<span>MS Metabolomics Data</span> through <span>MS1 Spectrum</span> and <span>Time Prediction</span>.”</span> <em>Analytical Chemistry</em> 88 (18): 9226–34. <a href="https://doi.org/10.1021/acs.analchem.6b02479">https://doi.org/10.1021/acs.analchem.6b02479</a>.
 </div>
 <div id="ref-chaleckis2019" class="csl-entry">
 Chaleckis, Romanas, Isabel Meister, Pei Zhang, and Craig E Wheelock. 2019. <span>“Challenges, Progress and Promises of Metabolite Annotation for <span>LC</span>–<span class="nocase">MS-based</span> Metabolomics.”</span> <em>Current Opinion in Biotechnology</em>, Analytical <span>Biotechnology</span>, vol. 55 (February): 44–50. <a href="https://doi.org/10.1016/j.copbio.2018.07.010">https://doi.org/10.1016/j.copbio.2018.07.010</a>.
@@ -990,7 +990,7 @@ Chaleckis, Romanas, Isabel Meister, Pei Zhang, and Craig E Wheelock. 2019. <span
 Charbonnet, Joseph A., Carrie A. McDonough, Feng Xiao, et al. 2022. <span>“Communicating <span>Confidence</span> of <span>Per-</span> and <span>Polyfluoroalkyl Substance Identification</span> via <span>High-Resolution Mass Spectrometry</span>.”</span> <em>Environmental Science &amp; Technology Letters</em>, ahead of print, May. <a href="https://doi.org/10.1021/acs.estlett.2c00206">https://doi.org/10.1021/acs.estlett.2c00206</a>.
 </div>
 <div id="ref-chen2021" class="csl-entry">
-Chen, Li, Wenyun Lu, Lin Wang, et al. 2021. <span>“Metabolite Discovery Through Global Annotation of Untargeted Metabolomics Data.”</span> <em>Nature Methods</em> 18 (11): 1377–85. <a href="https://doi.org/10.1038/s41592-021-01303-3">https://doi.org/10.1038/s41592-021-01303-3</a>.
+Chen, Li, Wenyun Lu, Lin Wang, et al. 2021. <span>“Metabolite Discovery through Global Annotation of Untargeted Metabolomics Data.”</span> <em>Nature Methods</em> 18 (11): 1377–85. <a href="https://doi.org/10.1038/s41592-021-01303-3">https://doi.org/10.1038/s41592-021-01303-3</a>.
 </div>
 <div id="ref-chokkathukalam2013" class="csl-entry">
 Chokkathukalam, Achuthanunni, Andris Jankevics, Darren J. Creek, Fiona Achcar, Michael P. Barrett, and Rainer Breitling. 2013. <span>“<span class="nocase">mzMatch</span>–<span>ISO</span>: An <span>R</span> Tool for the Annotation and Relative Quantification of Isotope-Labelled Mass Spectrometry Data.”</span> <em>Bioinformatics</em> 29 (2): 281–83. <a href="https://doi.org/10.1093/bioinformatics/bts674">https://doi.org/10.1093/bioinformatics/bts674</a>.
@@ -1017,7 +1017,7 @@ Domingo-Almenara, Xavier, J. Rafael Montenegro-Burke, H. Paul Benton, and Gary S
 Dührkop, Kai, Markus Fleischauer, Marcus Ludwig, et al. 2019. <span>“<span>SIRIUS</span> 4: A Rapid Tool for Turning Tandem Mass Spectra into Metabolite Structure Information.”</span> <em>Nature Methods</em> 16 (4): 299–302. <a href="https://doi.org/10.1038/s41592-019-0344-8">https://doi.org/10.1038/s41592-019-0344-8</a>.
 </div>
 <div id="ref-dyar2018" class="csl-entry">
-<span class="nocase">Dyar, Kenneth A., Dominik Lutter, Anna Artati, et al.</span> 2018. <span>“Atlas of <span class="nocase">Circadian Metabolism Reveals System-wide Coordination</span> and <span>Communication</span> Between <span>Clocks</span>.”</span> <em>Cell</em> 174 (6): 1571–1585.e11. <a href="https://doi.org/10.1016/j.cell.2018.08.042">https://doi.org/10.1016/j.cell.2018.08.042</a>.
+<span class="nocase">Dyar, Kenneth A., Dominik Lutter, Anna Artati, et al.</span> 2018. <span>“Atlas of <span class="nocase">Circadian Metabolism Reveals System-wide Coordination</span> and <span>Communication</span> between <span>Clocks</span>.”</span> <em>Cell</em> 174 (6): 1571–1585.e11. <a href="https://doi.org/10.1016/j.cell.2018.08.042">https://doi.org/10.1016/j.cell.2018.08.042</a>.
 </div>
 <div id="ref-englerhart2024" class="csl-entry">
 Engler Hart, Chloe, Tobias Kind, Pieter C. Dorrestein, David Healey, and Daniel Domingo-Fernández. 2024. <span>“Weighting <span>Low-Intensity MS</span>/<span>MS Ions</span> and m/z <span>Frequency</span> for <span>Spectral Library Annotation</span>.”</span> <em>Journal of the American Society for Mass Spectrometry</em> 35 (2): 266–74. <a href="https://doi.org/10.1021/jasms.3c00353">https://doi.org/10.1021/jasms.3c00353</a>.
@@ -1113,7 +1113,7 @@ Loos, Martin, and Heinz Singer. 2017. <span>“Nontargeted Homologue Series Extr
 Ma, Yan, Tobias Kind, Dawei Yang, Carlos Leon, and Oliver Fiehn. 2014. <span>“<span>MS2Analyzer</span>: <span>A Software</span> for <span>Small Molecule Substructure Annotations</span> from <span>Accurate Tandem Mass Spectra</span>.”</span> <em>Analytical Chemistry</em> 86 (21): 10724–31. <a href="https://doi.org/10.1021/ac502818e">https://doi.org/10.1021/ac502818e</a>.
 </div>
 <div id="ref-mahieu2017" class="csl-entry">
-Mahieu, Nathaniel G., and Gary J. Patti. 2017. <span>“Systems-<span>Level Annotation</span> of a <span>Metabolomics Data Set Reduces</span> 25 000 <span>Features</span> to <span>Fewer</span> Than 1000 <span>Unique Metabolites</span>.”</span> <em>Analytical Chemistry</em> 89 (19): 10397–406. <a href="https://doi.org/10.1021/acs.analchem.7b02380">https://doi.org/10.1021/acs.analchem.7b02380</a>.
+Mahieu, Nathaniel G., and Gary J. Patti. 2017. <span>“Systems-<span>Level Annotation</span> of a <span>Metabolomics Data Set Reduces</span> 25 000 <span>Features</span> to <span>Fewer</span> than 1000 <span>Unique Metabolites</span>.”</span> <em>Analytical Chemistry</em> 89 (19): 10397–406. <a href="https://doi.org/10.1021/acs.analchem.7b02380">https://doi.org/10.1021/acs.analchem.7b02380</a>.
 </div>
 <div id="ref-mahieu2016a" class="csl-entry">
 Mahieu, Nathaniel G., Jonathan L. Spalding, Susan J. Gelman, and Gary J. Patti. 2016. <span>“Defining and <span>Detecting Complex Peak Relationships</span> in <span>Mass Spectral Data</span>: <span>The Mz</span>.unity <span>Algorithm</span>.”</span> <em>Analytical Chemistry</em> 88 (18): 9037–46. <a href="https://doi.org/10.1021/acs.analchem.6b01702">https://doi.org/10.1021/acs.analchem.6b01702</a>.
@@ -1140,7 +1140,7 @@ Qiu, Feng, Dennis D. Fine, Daniel J. Wherritt, Zhentian Lei, and Lloyd W. Sumner
 Qiu, Feng, Zhentian Lei, and Lloyd W. Sumner. 2018. <span>“<span>MetExpert</span>: <span>An</span> Expert System to Enhance Gas Chromatography-Mass Spectrometry-Based Metabolite Identifications.”</span> <em>Analytica Chimica Acta</em>, Analytical <span>Metabolomics</span>, vol. 1037 (December): 316–26. <a href="https://doi.org/10.1016/j.aca.2018.03.052">https://doi.org/10.1016/j.aca.2018.03.052</a>.
 </div>
 <div id="ref-ruttkies2016" class="csl-entry">
-Ruttkies, Christoph, Emma L. Schymanski, Sebastian Wolf, Juliane Hollender, and Steffen Neumann. 2016. <span>“<span>MetFrag</span> Relaunched: Incorporating Strategies Beyond in Silico Fragmentation.”</span> <em>Journal of Cheminformatics</em> 8 (January): 3. <a href="https://doi.org/10.1186/s13321-016-0115-9">https://doi.org/10.1186/s13321-016-0115-9</a>.
+Ruttkies, Christoph, Emma L. Schymanski, Sebastian Wolf, Juliane Hollender, and Steffen Neumann. 2016. <span>“<span>MetFrag</span> Relaunched: Incorporating Strategies beyond in Silico Fragmentation.”</span> <em>Journal of Cheminformatics</em> 8 (January): 3. <a href="https://doi.org/10.1186/s13321-016-0115-9">https://doi.org/10.1186/s13321-016-0115-9</a>.
 </div>
 <div id="ref-scheltema2011" class="csl-entry">
 Scheltema, Richard A., Andris Jankevics, Ritsert C. Jansen, Morris A. Swertz, and Rainer Breitling. 2011. <span>“<span>PeakML</span>/<span class="nocase">mzMatch</span>: <span>A File Format</span>, <span>Java Library</span>, <span>R Library</span>, and <span>Tool-Chain</span> for <span>Mass Spectrometry Data Analysis</span>.”</span> <em>Analytical Chemistry</em> 83 (7): 2786–93. <a href="https://doi.org/10.1021/ac2000994">https://doi.org/10.1021/ac2000994</a>.
@@ -1251,7 +1251,7 @@ Zhang, Hailiang, Qiong Yang, Ting Xie, Yue Wang, Zhimin Zhang, and Hongmei Lu. 2
 Zhang, Xiuqiong, Zaifang Li, Chunxia Zhao, et al. 2024. <span>“Leveraging <span>Unidentified Metabolic Features</span> for <span>Key Pathway Discovery</span>: <span class="nocase">Chemical Classification-driven Network Analysis</span> in <span>Untargeted Metabolomics</span>.”</span> <em>Analytical Chemistry</em>, ahead of print, February. <a href="https://doi.org/10.1021/acs.analchem.3c04591">https://doi.org/10.1021/acs.analchem.3c04591</a>.
 </div>
 <div id="ref-zhang2023" class="csl-entry">
-Zhang, Yuhao, Jingyu Liao, Wanqi Le, Gaosong Wu, and Weidong Zhang. 2023. <span>“Improving the <span>Data Quality</span> of <span>Untargeted Metabolomics</span> Through a <span>Targeted Data-Dependent Acquisition Based</span> on an <span>Inclusion List</span> of <span>Differential</span> and <span>Preidentified Ions</span>.”</span> <em>Analytical Chemistry</em> 95 (34): 12964–73. <a href="https://doi.org/10.1021/acs.analchem.3c02888">https://doi.org/10.1021/acs.analchem.3c02888</a>.
+Zhang, Yuhao, Jingyu Liao, Wanqi Le, Gaosong Wu, and Weidong Zhang. 2023. <span>“Improving the <span>Data Quality</span> of <span>Untargeted Metabolomics</span> through a <span>Targeted Data-Dependent Acquisition Based</span> on an <span>Inclusion List</span> of <span>Differential</span> and <span>Preidentified Ions</span>.”</span> <em>Analytical Chemistry</em> 95 (34): 12964–73. <a href="https://doi.org/10.1021/acs.analchem.3c02888">https://doi.org/10.1021/acs.analchem.3c02888</a>.
 </div>
 <div id="ref-zhao2023" class="csl-entry">
 Zhao, Tingting, Shipei Xing, Huaxu Yu, and Tao Huan. 2023. <span>“De <span>Novo Cleaning</span> of <span>Chimeric MS</span>/<span>MS Spectra</span> for <span>LC-MS</span>/<span>MS-Based Metabolomics</span>.”</span> <em>Analytical Chemistry</em> 95 (35): 13018–28. <a href="https://doi.org/10.1021/acs.analchem.3c00736">https://doi.org/10.1021/acs.analchem.3c00736</a>.
@@ -1260,7 +1260,7 @@ Zhao, Tingting, Shipei Xing, Huaxu Yu, and Tao Huan. 2023. <span>“De <span>Nov
 Zheng, Fujian, Lei You, Xinjie Zhao, Xin Lu, and Guowang Xu. 2024. <span>“Predicting <span>Tandem Mass Spectra</span> of <span>Small Molecules Using Graph Embedding</span> of <span>Precursor-Product Ion Pair Graph</span>.”</span> <em>Analytical Chemistry</em>, ahead of print, November. <a href="https://doi.org/10.1021/acs.analchem.4c04375">https://doi.org/10.1021/acs.analchem.4c04375</a>.
 </div>
 <div id="ref-zhou2022" class="csl-entry">
-Zhou, Zhiwei, Mingdu Luo, Haosong Zhang, Yandong Yin, Yuping Cai, and Zheng-Jiang Zhu. 2022. <span>“Metabolite Annotation from Knowns to Unknowns Through Knowledge-Guided Multi-Layer Metabolic Networking.”</span> <em>Nature Communications</em> 13 (1): 6656. <a href="https://doi.org/10.1038/s41467-022-34537-6">https://doi.org/10.1038/s41467-022-34537-6</a>.
+Zhou, Zhiwei, Mingdu Luo, Haosong Zhang, Yandong Yin, Yuping Cai, and Zheng-Jiang Zhu. 2022. <span>“Metabolite Annotation from Knowns to Unknowns through Knowledge-Guided Multi-Layer Metabolic Networking.”</span> <em>Nature Communications</em> 13 (1): 6656. <a href="https://doi.org/10.1038/s41467-022-34537-6">https://doi.org/10.1038/s41467-022-34537-6</a>.
 </div>
 <div id="ref-zhu2025" class="csl-entry">
 <span class="nocase">Zhu, Yuxuan et al.</span> 2025. <span>“Large Language Models Empowered to Predict Collision Cross-Section Values from Mass Spectra.”</span> <em>Analytical Chemistry</em>.

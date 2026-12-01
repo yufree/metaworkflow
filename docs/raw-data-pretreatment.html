@@ -6,7 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <title>Chapter 6 Raw Data Pretreatment | Meta-Workflow</title>
   <meta name="description" content="This is a workflow for metabolomics studies." />
-  <meta name="generator" content="bookdown 0.46 and GitBook 2.6.7" />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
 
   <meta property="og:title" content="Chapter 6 Raw Data Pretreatment | Meta-Workflow" />
   <meta property="og:type" content="book" />
@@ -23,7 +23,7 @@
 <meta name="author" content="Miao YU" />
 
 
-<meta name="date" content="2026-04-02" />
+<meta name="date" content="2026-12-01" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -55,14 +55,14 @@
 <script src="libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
 <script src="libs/viz-1.8.2/viz.js"></script>
 <link href="libs/DiagrammeR-styles-0.2/styles.css" rel="stylesheet" />
-<script src="libs/grViz-binding-1.0.11/grViz.js"></script>
+<script src="libs/grViz-binding-1.0.12/grViz.js"></script>
 <link href="libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet" />
 <script src="libs/d3-3.3.8/d3.min.js"></script>
 <script src="libs/dagre-0.4.0/dagre-d3.min.js"></script>
 <link href="libs/mermaid-0.3.0/dist/mermaid.css" rel="stylesheet" />
 <script src="libs/mermaid-0.3.0/dist/mermaid.slim.min.js"></script>
 <script src="libs/chromatography-0.1/chromatography.js"></script>
-<script src="libs/DiagrammeR-binding-1.0.11/DiagrammeR.js"></script>
+<script src="libs/DiagrammeR-binding-1.0.12/DiagrammeR.js"></script>
 
 
 <style type="text/css">
@@ -665,17 +665,17 @@ Figure 6.5: Demo of many GC/LC-MS data
 ## 
 ## Coefficients:
 ##             Estimate Std. Error z value Pr(&gt;|z|)    
-## (Intercept)   1.0000     0.4466   2.239   0.0252 *  
+## (Intercept)   1.0000     0.4325   2.312   0.0208 *  
 ## x            10.0000     0.3162  31.623   &lt;2e-16 ***
-## Log(scale)    2.1846     0.0000     Inf   &lt;2e-16 ***
+## Log(scale)    2.1746     0.0000     Inf   &lt;2e-16 ***
 ## ---
 ## Signif. codes:  0 &#39;***&#39; 0.001 &#39;**&#39; 0.01 &#39;*&#39; 0.05 &#39;.&#39; 0.1 &#39; &#39; 1
 ## 
-## Scale: 8.887 
+## Scale: 8.799 
 ## 
 ## Gaussian distribution
 ## Number of Newton-Raphson Iterations: 1 
-## Log-likelihood: -3104 on 3 Df
+## Log-likelihood: -3094 on 3 Df
 ## Wald-statistic:  1000 on 1 Df, p-value: &lt; 2.22e-16</code></pre>
 <p>According to Ronald Hites’s simulation<span class="citation">(<a href="#ref-hites2019">Hites 2019</a>)</span>, measurements below the LOD (even missing measurements) with the LOD/2 or with the <span class="math inline">\(LOD/\sqrt2\)</span> causes little bias and “Any time you have a % non-detected &gt;20%, for whatever reason, it is unlikely that the data set can give useful results.”</p>
 <p>Another study find random forest could be the best imputation method for missing at random (MAR), and missing completely at random (MCAR) data. Quantile regression imputation of left-censored data is the best imputation methods for left-censored missing not at random data <span class="citation">(<a href="#ref-wei2018">Wei et al. 2018</a>)</span>.</p>
@@ -743,7 +743,7 @@ Fenaille, François, Pierre Barbier Saint-Hilaire, Kathleen Rousseau, and Christ
 Fu, Hai-Yan, Ou Hu, Yue-Ming Zhang, et al. 2017. <span>“Mass-Spectra-Based Peak Alignment for Automatic Nontargeted Metabolic Profiling Analysis for Biomarker Screening in Plant Samples.”</span> <em>Journal of Chromatography A</em> 1513 (Supplement C): 201–9. <a href="https://doi.org/10.1016/j.chroma.2017.07.044">https://doi.org/10.1016/j.chroma.2017.07.044</a>.
 </div>
 <div id="ref-gadara2021" class="csl-entry">
-Gadara, Darshak, Katerina Coufalikova, Juraj Bosak, David Smajs, and Zdenek Spacil. 2021. <span>“Systematic <span>Feature Filtering</span> in <span>Exploratory Metabolomics</span>: <span>Application</span> Toward <span>Biomarker Discovery</span>.”</span> <em>Analytical Chemistry</em> 93 (26): 9103–10. <a href="https://doi.org/10.1021/acs.analchem.1c00816">https://doi.org/10.1021/acs.analchem.1c00816</a>.
+Gadara, Darshak, Katerina Coufalikova, Juraj Bosak, David Smajs, and Zdenek Spacil. 2021. <span>“Systematic <span>Feature Filtering</span> in <span>Exploratory Metabolomics</span>: <span>Application</span> toward <span>Biomarker Discovery</span>.”</span> <em>Analytical Chemistry</em> 93 (26): 9103–10. <a href="https://doi.org/10.1021/acs.analchem.1c00816">https://doi.org/10.1021/acs.analchem.1c00816</a>.
 </div>
 <div id="ref-giebelhaus2022" class="csl-entry">
 <span class="nocase">Giebelhaus, Ryland T., Michael D. Sorochan Armstrong, A. Paulina de la Mata, and James J. Harynuk</span>. 2022. <span>“Untargeted Region of Interest Selection for Gas Chromatography – Mass Spectrometry Data Using a Pseudo <span class="nocase">F-ratio</span> Moving Window.”</span> <em>Journal of Chromatography A</em> 1682 (October): 463499. <a href="https://doi.org/10.1016/j.chroma.2022.463499">https://doi.org/10.1016/j.chroma.2022.463499</a>.
@@ -767,7 +767,7 @@ Hites, Ronald A. 2019. <span>“Correcting for <span>Censored Environmental Meas
 Houriet, Joelle, Warren S. Vidar, Preston K. Manwill, Daniel A. Todd, and Nadja B. Cech. 2022. <span>“How <span>Low Can You Go</span>? <span>Selecting Intensity Thresholds</span> for <span>Untargeted Metabolomics Data Preprocessing</span>.”</span> <em>Analytical Chemistry</em> 94 (51): 17964–71. <a href="https://doi.org/10.1021/acs.analchem.2c04088">https://doi.org/10.1021/acs.analchem.2c04088</a>.
 </div>
 <div id="ref-hu2019" class="csl-entry">
-Hu, Yaxi, Betty Cai, and Tao Huan. 2019. <span>“Enhancing <span>Metabolome Coverage</span> in <span>Data-Dependent LC</span>–<span>MS</span>/<span>MS Analysis</span> Through an <span>Integrated Feature Extraction Strategy</span>.”</span> <em>Analytical Chemistry</em> 91 (22): 14433–41. <a href="https://doi.org/10.1021/acs.analchem.9b02980">https://doi.org/10.1021/acs.analchem.9b02980</a>.
+Hu, Yaxi, Betty Cai, and Tao Huan. 2019. <span>“Enhancing <span>Metabolome Coverage</span> in <span>Data-Dependent LC</span>–<span>MS</span>/<span>MS Analysis</span> through an <span>Integrated Feature Extraction Strategy</span>.”</span> <em>Analytical Chemistry</em> 91 (22): 14433–41. <a href="https://doi.org/10.1021/acs.analchem.9b02980">https://doi.org/10.1021/acs.analchem.9b02980</a>.
 </div>
 <div id="ref-kew2017" class="csl-entry">
 Kew, William, John W. T. Blackburn, David J. Clarke, and Dušan Uhrín. 2017. <span>“Interactive van <span>Krevelen</span> Diagrams – <span>Advanced</span> Visualisation of Mass Spectrometry Data of Complex Mixtures.”</span> <em>Rapid Communications in Mass Spectrometry</em> 31 (7): 658–62. <a href="https://doi.org/10.1002/rcm.7823">https://doi.org/10.1002/rcm.7823</a>.
