@@ -39,7 +39,7 @@ RSS_URL = (
 REPO = "yufree/metaworkflow"
 EMBEDDINGS_FILE = "book_embeddings.json"
 EMBEDDING_MODEL = "text-embedding-3-small"
-CHAT_MODEL = "gpt-5-mini"
+CHAT_MODEL = "gpt-6.1-terra"
 TOP_K = 3  # Number of candidate sections for LLM to choose from
 SIMILARITY_THRESHOLD = 0.5  # Minimum cosine similarity to consider a match
 
@@ -135,8 +135,8 @@ Respond in this exact JSON format:
             {"role": "system", "content": "Respond only with valid JSON."},
             {"role": "user", "content": prompt},
         ],
-        max_tokens=400,
-        temperature=0.3,
+        max_completion_tokens=1500,
+        reasoning_effort="low",
     )
 
     text = response.choices[0].message.content.strip()
