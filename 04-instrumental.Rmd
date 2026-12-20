@@ -42,6 +42,8 @@ This work introduce Sequential Quantification using Isotope Dilution (SQUID), a 
 
 For metabolomics, high resolution mass spectrum should be used to make identification of compounds easier. The Mass Resolving Power is very important for annotation and high resolution mass spectrum should be calibrated in real time. The region between 400--800 m/z was influenced the most by resolution[@najdekr2016]. Orbitrap Fusion's performance was evaluated here[@barbiersainthilaire2018], as well as the comparison with Fourier transform ion cyclotron resonance (FT-ICR)[@ghaste2016; @huang2021]. Mass Difference Maps could recalibrate HRMS data [@smirnov2019].
 
+High mass resolving power can improve quantitative sensitivity by separating analyte signals from near-isobaric background ions. For bile acids in human plasma, an Orbitrap instrument showed a 10-fold sensitivity improvement over a lower-resolution ion trap [@NEWREF_rcm.70219].
+
 ## Instrument comparison
 
 Different mass analyzers provide different trade-offs in resolution, scan speed, sensitivity, dynamic range, and suitability for quantitative work.
