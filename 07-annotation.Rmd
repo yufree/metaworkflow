@@ -115,6 +115,8 @@ Several complementary approaches are being developed to reduce the annotation ga
 
 For a comprehensive review of bioinformatics tools tackling the dark metabolome, see Koelmel et al.[@koelmel2025].
 
+A rotundone-related feature in Syrah grapes and wines was putatively annotated using accurate mass, fragmentation patterns, and density functional theory calculations, although it appeared as a singleton in a GNPS molecular network [@NEWREF_rcm.70223]. This illustrates how computational fragmentation can support annotation when molecular networking provides limited structural context.
+
 ## Step 1: constrain candidates by molecular formula
 
 Once the annotation limits are clear, the next step is to reduce the candidate space using accurate mass, isotope patterns, and chemical plausibility rules before structural searching.
